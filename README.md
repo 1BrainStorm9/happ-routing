@@ -1,4 +1,4 @@
-# AbobikPopik routing для Happ
+# routing для Happ
 
 Профиль на основе [RoscomVPN](https://github.com/hydraponique/roscomvpn-routing) с собственными дополнениями. Исходные правила и geo-базы предоставляются авторами RoscomVPN.
 
